@@ -1,0 +1,60 @@
+========================================
+APP STORE LISTING — chickennugget.ai
+========================================
+
+SUBTITLE (30 chars max):
+Your Private On-Device AI
+
+----------------------------------------
+
+DESCRIPTION:
+
+Meet chickennugget.ai — a personal AI assistant that runs entirely on your iPhone. No cloud. No accounts. No data ever leaves your device. It works on a plane, in the subway, or anywhere with zero connection.
+
+Think of it as a tiny, surprisingly smart companion that lives on your phone and actually knows how to use it.
+
+WHAT IT CAN DO
+
+chickennugget.ai comes with built-in skills that activate when you need them:
+
+- Calendar — View your schedule, create events, reschedule meetings through conversation
+- Reminders — Create and search reminders with natural language
+- Contacts — Look up people by name or phone number from your address book
+- Web Search — Search the web and browse pages with built-in WebKit
+- Home Control — Control your smart home lights and devices through HomeKit
+- Maps & Navigation — Find places, get directions, start navigation with one ask
+- Device Info — Check battery level, device model, and current time
+
+Just talk naturally. The assistant figures out which skills to use.
+
+100% ON-DEVICE AI
+
+All AI processing runs locally on your iPhone's Neural Engine. Your conversations, personal data, and requests never touch a server.
+
+Supported models:
+- Apple Intelligence — fast, private, deeply integrated with iOS
+- Gemma 4 — coming soon
+
+YOUR DATA STAYS YOURS
+
+No analytics. No tracking. No third-party data sharing. Every conversation is stored locally and deleted when you clear your history or uninstall the app. We literally cannot see your data — because it never leaves your phone.
+
+Perfect for:
+- Flights and airplane mode
+- Subway and underground commutes
+- Traveling abroad with no data plan
+- Anyone who values privacy
+
+Free. Private. No account needed. Just install and go.
+
+----------------------------------------
+
+KEYWORDS (100 chars max):
+ai,assistant,private,offline,local,llm,calendar,reminders,contacts,homekit,on-device,agent
+
+----------------------------------------
+
+CATEGORY: Utilities
+SECONDARY CATEGORY: Productivity
+
+========================================
